@@ -1,6 +1,6 @@
 # ["Cognate Language" Project](https://hchiam.github.io/cognateLanguage/)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT) (GitHub repo start date [July 28th 2016](https://github.com/hchiam/cognateLanguage/commit/fa496652e29a9304e81067b44f23099fd36e83f2).)
 
 A language with special mnemonic properties.
 
