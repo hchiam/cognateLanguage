@@ -61,7 +61,7 @@ def formatInput(input):
     input = input.lower()
 
     # remove repeating spaces from what remains
-    input = re.sub(' +', ' ', input)
+    input = re.sub(r'\s+', ' ', input).strip()
 
     # print (input) # debug output
 
@@ -71,6 +71,7 @@ filename = 'hashtable.pkl' # 'output_shortlist.txt'
 data = {}
 user_input = ''
 translation = '< Translation Not Found. >'
+shortTranslation = translation
 
 user_input = input('Enter English word or sentence gloss to translate [and then hit Enter key]:\n\t')
 
@@ -154,8 +155,8 @@ if user_input != "":
             if translationFound == False:
                 translation += '[?]' + ' '
 
-# remove final space ' '
-translation = translation[:-1]
+    # remove final space ' '
+    translation = translation[:-1].capitalize()+'.'
 
-print ('Long Translation:\n\t' + '"' + translation.capitalize()+'.' + '"')
+print ('Long Translation:\n\t' + '"' + translation + '"')
 print ('Short Translation:\n\t' + shortTranslation)

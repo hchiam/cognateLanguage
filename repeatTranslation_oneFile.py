@@ -69,7 +69,7 @@ while keepGoing:
     inputData = inputData.lower()
 
     # remove repeating spaces from what remains
-    inputData = re.sub(' +', ' ', inputData)
+    inputData = re.sub(r'\s+', ' ', inputData).strip()
 
     # print inputData # debug output
 
@@ -113,12 +113,12 @@ while keepGoing:
             if translationFound == False:
                 translation += '[?]' + ' '
 
-    # remove final space ' '
-    translation = translation[:-1]
+        # remove final space ' '
+        translation = translation[:-1].capitalize()+'.'
     # # add final letter
     # shortTranslation += trackLastLetterOfLastWord # THIS GOES WITH REMOVING FINAL LETTER FROM EACH WORD
 
-    print ('Long Translation:\n\t' + '"' + translation.capitalize()+'.' + '"')
+    print ('Long Translation:\n\t' + '"' + translation + '"')
     print ('Short Translation:\n\t' + shortTranslation)
 
     if (sys.version_info > (3, 0)):
